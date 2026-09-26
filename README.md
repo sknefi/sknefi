@@ -11,7 +11,7 @@
 
 - 🔧 I enjoy working with **APIs, databases, authentication, infrastructure, and deployment workflows**
 
-- 🎓 I’m studying at **Unicorn University** and **42 Prague**
+- 🎓 I’m studying at **VŠE FIS** and **42 Prague**
 
 - 📚 I try to push myself every day, contribute to software consistently, and keep improving
 
