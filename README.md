@@ -20,10 +20,24 @@
 - 🚀 More information about me: **[sknefi.github.io](https://sknefi.github.io/)**
 
 
-<h3 align="left">Main Stack:</h3>
+<h3 align="left">Main Stack</h3>
 
-![Main Stack](https://go-skill-icons.vercel.app/api/icons?i=mongodb,expressjs,react,nodejs,typescript,docker,nginx&perline=7)
+<p align="left">
+  <img src="https://sknefi.github.io/skill-icons/mongodb.svg" width="48" alt="MongoDB" />&nbsp;
+  <img src="https://sknefi.github.io/skill-icons/expressjs.svg" width="48" alt="Express.js" />&nbsp;
+  <img src="https://sknefi.github.io/skill-icons/react.svg" width="48" alt="React" />&nbsp;
+  <img src="https://sknefi.github.io/skill-icons/nodejs.svg" width="48" alt="Node.js" />&nbsp;
+  <img src="https://sknefi.github.io/skill-icons/typescript.svg" width="48" alt="TypeScript" />&nbsp;
+  <img src="https://sknefi.github.io/skill-icons/docker.svg" width="48" alt="Docker" />&nbsp;
+  <img src="https://sknefi.github.io/skill-icons/nginx.svg" width="48" alt="Nginx" />
+</p>
 
-<h3 align="left">Daily Tools:</h3>
+<h3 align="left">Daily Tools</h3>
 
-![Daily Tools](https://go-skill-icons.vercel.app/api/icons?i=cursor,chatgpt,git,github,linkedin&perline=5)
+<p align="left">
+  <img src="https://sknefi.github.io/skill-icons/cursor.svg" width="48" alt="Cursor" />&nbsp;
+  <img src="https://sknefi.github.io/skill-icons/chatgpt.svg" width="48" alt="ChatGPT" />&nbsp;
+  <img src="https://sknefi.github.io/skill-icons/git.svg" width="48" alt="Git" />&nbsp;
+  <img src="https://sknefi.github.io/skill-icons/github.svg" width="48" alt="GitHub" />&nbsp;
+  <img src="https://sknefi.github.io/skill-icons/linkedin.svg" width="48" alt="LinkedIn" />
+</p>
